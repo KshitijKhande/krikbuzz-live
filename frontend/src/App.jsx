@@ -2,8 +2,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:8080/api";
-const WS = "ws://localhost:8080/ws";
+const API = "https://krikbuzz-live-backend-z9uy.onrender.com/api";
+const WS = "wss://krikbuzz-live-backend-z9uy.onrender.com/ws";
 
 export default function App() {
   const [token, setToken] = useState(localStorage.getItem("krikbuzz_token") || "");
