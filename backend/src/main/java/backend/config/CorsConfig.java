@@ -15,13 +15,14 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
-                    .allowedOrigins(
+                    .allowedOriginPatterns(
                         "http://localhost:5173",
-                        "https://krikbuzz-live-deploy-black.vercel.app"
+                        "https://*.vercel.app"
                     )
                     .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                     .allowedHeaders("*")
-                    .allowCredentials(false);
+                    .allowCredentials(false)
+                    .maxAge(3600);
             }
         };
     }
